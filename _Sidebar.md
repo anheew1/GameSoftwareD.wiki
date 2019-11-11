@@ -8,3 +8,5 @@
 
 ## Development Log
 
+[Development Logs](https://github.com/anheew1/GameSoftwareD/wiki/Development-Log)
+
