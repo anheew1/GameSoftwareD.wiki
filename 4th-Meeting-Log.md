@@ -1,7 +1,7 @@
 
 ## 11월 18일
 
-car를 stage에 적용함 (성공)
+* Car를 Stage에 적용함 (성공)
 
 ## Next to do 
 
